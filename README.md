@@ -20,15 +20,11 @@
    ```bash
    uv sync
    ```
-2. Salin `.env.example` menjadi `.env` (jika belum ada) dan isi `GEMINI_API_KEY` dari Google AI Studio:
-   ```env
-   GEMINI_API_KEY=AIza...
-   ```
-3. Jalankan server web lokal:
+2. Jalankan server web lokal:
    ```bash
    uv run uvicorn app.main:app --reload --port 8000
    ```
-4. Buka browser ke `http://127.0.0.1:8000`.
+3. Buka browser ke `http://127.0.0.1:8000`.
 
 ## Menjalankan Evaluasi
 - Uji deterministik (offline: keamanan, RAG, tool):
