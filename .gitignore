@@ -1,0 +1,19 @@
+# Environment & Secrets (Modul 11: Jangan pernah commit API key)
+.env
+.env.local
+.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs & Generated Evaluation Outputs
+logs/
+eval_results.json
+
+# OS
+.DS_Store
+Thumbs.db
