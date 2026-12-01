@@ -70,10 +70,11 @@ def wrap_untrusted_input(text: str) -> str:
 
 
 def sanitize_output(model_text: str) -> str:
-    """Mencegah kebocoran API key atau rahasia pada output model (Modul 11)."""
+    """Mencegah kebocoran API key atau rahasia pada output model serta membersihkan tag sumber internal."""
     if not model_text:
         return ""
     cleaned = SECRET_LEAK_PATTERN.sub("[REDACTED_SECRET]", model_text)
+    cleaned = re.sub(r"\s*\[Sumber:\s*[^\]]+\]", "", cleaned, flags=re.IGNORECASE).strip()
     for env_name in ("GEMINI_API_KEY", "GROQ_API_KEY"):
         configured_key = os.getenv(env_name, "").strip()
         if len(configured_key) > 10 and configured_key in cleaned:

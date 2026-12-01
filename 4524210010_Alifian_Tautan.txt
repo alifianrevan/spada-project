@@ -1,0 +1,9 @@
+Nama: Alifian Revan Arnanta
+NPM: 4524210010
+Judul Proyek: PustakaAI — Asisten Cerdas Perpustakaan Berbasis Generative AI
+
+1. Tautan Repositori Kode (GitHub - Public):
+   https://github.com/alifianrevan/spada-project.git  
+
+2. Tautan Video Demo:
+   https://drive.google.com/drive/folders/1qWnWxXi6A0mcR4AKiBkBJWwOA2I6iKWv?usp=sharing
